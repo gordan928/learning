@@ -248,7 +248,7 @@ function mergeIntoCloud(cloud, lessons, localSeconds, todayStr){
         url: les.url,
         description: "教學影片入口・" + (les.src || ""),
         duration: 0,
-        completed: false,
+        completed: true,
         notes: "",
         focusSeconds: sec
       });
@@ -261,10 +261,11 @@ function mergeIntoCloud(cloud, lessons, localSeconds, todayStr){
       if(!r.description) r.description = "教學影片入口・" + (les.src || "");
       if(r.duration === undefined) r.duration = 0;
       if(r.notes === undefined) r.notes = "";
-      if(r.completed === undefined) r.completed = false;
+      r.completed = true; // 有觀看秒數即視為今日已學習，DailyStats 才會帶科目/課名
       r.focusSeconds = Math.max(Math.floor(Number(r.focusSeconds)||0), sec);
     }
   });
+  resources.forEach(function(r){ if(String(r.id||"").indexOf("tv_")===0 && (Number(r.focusSeconds)||0)>0) r.completed = true; });
   // 今日 history 快照依全部 resources 重算（欄位比照 learning.html updateTodayHistorySnapshot）
   var completedItems = resources.filter(function(r){ return r.completed; });
   var entry = {
