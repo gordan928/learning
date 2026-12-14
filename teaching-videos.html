@@ -130,7 +130,6 @@ footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1
   <div class="tvtimer"><span class="clock" id="tvClock">00:00</span><span class="tvhint" id="tvHint"></span></div>
   <div class="tvbtns">
     <button class="tvbtn primary" id="tvFinishBtn">✅ 看完了，結束計時</button>
-    <a class="tvbtn ghost" id="tvDirectLink" target="_blank" rel="noopener">直接開啟原連結（不計時）</a>
   </div>
  </div>
 </div>
@@ -382,7 +381,6 @@ function openLesson(a){
   var already = Math.floor(Number(state.seconds[active.id]) || 0);
   document.getElementById("tvMeta").textContent = (active.src || "") +
     (already > 0 ? "・今日已看 " + formatDuration(already) : "");
-  document.getElementById("tvDirectLink").href = active.url;
   document.getElementById("tvClock").textContent = "00:00";
   document.getElementById("tvModal").classList.add("open");
   var media = document.getElementById("tvMedia");
