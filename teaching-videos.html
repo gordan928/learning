@@ -17,85 +17,447 @@ section{margin-top:26px}h2{font-size:20px;margin:0 0 2px}.sub{color:#999;font-si
 .badge{font-size:11px;padding:2px 8px;border-radius:99px;white-space:nowrap}
 .go{font-size:13px;color:#e07b39;font-weight:700;white-space:nowrap}
 footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1.8}
+
+.todaybar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff7e8;border:1px solid #f3ddba;border-radius:14px;padding:12px 16px;margin-top:14px;font-size:15px}
+.todaybar b{color:#e07b39;font-size:18px}
+.syncbadge{margin-left:auto;font-size:12px;color:#999}
+.syncbadge.ok{color:#1d7a3a}.syncbadge.err{color:#c0392b}
+.watched{font-size:12px;color:#1d7a3a;background:#e8f6ec;padding:2px 8px;border-radius:99px;white-space:nowrap}
+#tvModal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:50;padding:14px}
+#tvModal.open{display:flex;align-items:flex-start;justify-content:center;overflow-y:auto}
+.tvbox{background:#fff;border-radius:18px;max-width:720px;width:100%;padding:18px;margin:auto 0}
+.tvbox h3{margin:2px 0 4px;font-size:19px;line-height:1.4}
+.tvmeta{color:#999;font-size:13px;margin-bottom:12px}
+.tvmedia{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:12px;overflow:hidden}
+.tvmedia iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tvfallback{position:absolute;inset:0;background:#fdf6ec;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px}
+.tvtimer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.tvtimer .clock{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+.tvhint{color:#888;font-size:13px;flex:1;min-width:140px}
+.tvbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tvbtn{border:0;border-radius:12px;padding:13px 18px;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.tvbtn.primary{background:#e07b39;color:#fff}
+.tvbtn.ghost{background:#f3ece2;color:#555}
+.tvclose{float:right;border:0;background:#f3ece2;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
 </style></head><body><div class="wrap">
 <h1>🎬 Annie 的教學影片入口</h1>
 <div class="intro">用法：先看這一課的教學影片，看懂了再去
 <a href="https://gordan928.github.io/practice/practice-index.html">練習網站做題</a>；
 做錯或卡住的觀念，回到這裡重看對應那一課。
-<div class="legend">每一課都是專屬教學影片，點下去直接播放。</div></div>
-<section><h2>📖 國文</h2><p class="sub">翰林版國一上・逐課精讀</p><a class="row" href="https://www.youtube.com/watch?v=V1rp1SZb4PA" target="_blank" rel="noopener"><span class="name">第一課〈夏夜〉楊喚</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=2d3kkqMIKgE" target="_blank" rel="noopener"><span class="name">第二課〈無心的錯誤〉劉墉</span><span class="src">望子學院</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=LncNDVaRrHc" target="_blank" rel="noopener"><span class="name">第三課〈母親的教誨〉胡適</span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=-atk6C7cyng" target="_blank" rel="noopener"><span class="name">語文常識（一）標點符號使用法</span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=yaBDk32ooNQ" target="_blank" rel="noopener"><span class="name">第四課〈論語選〉</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=s1LN3BF9qUw" target="_blank" rel="noopener"><span class="name">第五課〈背影〉朱自清</span><span class="src">YouTube 國一上國文</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=in8wo0-_dj4" target="_blank" rel="noopener"><span class="name">第六課〈心囚〉杏林子</span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.facebook.com/reel/1475926721126805/" target="_blank" rel="noopener"><span class="name">語文常識（二）閱讀導航與資訊檢索</span><span class="src">Ten叔叔的10%學習法</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=1cA65oUhej8" target="_blank" rel="noopener"><span class="name">第七課〈兒時記趣〉沈復</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=j0v9PJnzXT0" target="_blank" rel="noopener"><span class="name">第八課〈朋友相交〉琹涵</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=KANk9pdMNkg" target="_blank" rel="noopener"><span class="name">第九課〈音樂家與職籃巨星〉王溢嘉</span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=YpQiI2DDP9A" target="_blank" rel="noopener"><span class="name">第十課〈玫瑰淚〉</span><span class="src">YouTube 國中1上國文 L10</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<div class="legend">每一課都是專屬教學影片，點下去開啟學習視窗播放並自動計時，觀看時間會上傳到學習紀錄。</div></div>
+<div class="todaybar">⏱️ 今日觀看時間 <b id="tvTodayTotal">0 分鐘</b><span class="syncbadge" id="tvSyncBadge">尚未同步</span></div>
+<section><h2>📖 國文</h2><p class="sub">翰林版國一上・逐課精讀</p><a class="row" href="https://www.youtube.com/watch?v=V1rp1SZb4PA" target="_blank" rel="noopener" data-tv-id="tv_chinese_24908945" data-subject="國文" data-name="第一課〈夏夜〉楊喚" data-src="好題聯播網"><span class="name">第一課〈夏夜〉楊喚</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=2d3kkqMIKgE" target="_blank" rel="noopener" data-tv-id="tv_chinese_fc9a2b69" data-subject="國文" data-name="第二課〈無心的錯誤〉劉墉" data-src="望子學院"><span class="name">第二課〈無心的錯誤〉劉墉</span><span class="watched" hidden></span><span class="src">望子學院</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=AUe7WhkgkF8" target="_blank" rel="noopener" data-tv-id="tv_chinese_24156160" data-subject="國文" data-name="第三課〈母親的教誨〉胡適" data-src="我的思房筆記"><span class="name">第三課〈母親的教誨〉胡適</span><span class="watched" hidden></span><span class="src">我的思房筆記</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=-atk6C7cyng" target="_blank" rel="noopener" data-tv-id="tv_chinese_0db554dc" data-subject="國文" data-name="語文常識（一）標點符號使用法" data-src="Ten叔叔的國文好好聽"><span class="name">語文常識（一）標點符號使用法</span><span class="watched" hidden></span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=yaBDk32ooNQ" target="_blank" rel="noopener" data-tv-id="tv_chinese_a9d6293c" data-subject="國文" data-name="第四課〈論語選〉" data-src="好題聯播網"><span class="name">第四課〈論語選〉</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=s1LN3BF9qUw" target="_blank" rel="noopener" data-tv-id="tv_chinese_7bfdef39" data-subject="國文" data-name="第五課〈背影〉朱自清" data-src="YouTube 國一上國文"><span class="name">第五課〈背影〉朱自清</span><span class="watched" hidden></span><span class="src">YouTube 國一上國文</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=in8wo0-_dj4" target="_blank" rel="noopener" data-tv-id="tv_chinese_a9149baf" data-subject="國文" data-name="第六課〈心囚〉杏林子" data-src="Ten叔叔的國文好好聽"><span class="name">第六課〈心囚〉杏林子</span><span class="watched" hidden></span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=Z4bwAc_ymnU" target="_blank" rel="noopener" data-tv-id="tv_chinese_b69855a6" data-subject="國文" data-name="語文常識（二）閱讀導航與資訊檢索" data-src="我的思房筆記（閱讀策略）"><span class="name">語文常識（二）閱讀導航與資訊檢索</span><span class="watched" hidden></span><span class="src">我的思房筆記（閱讀策略）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=1cA65oUhej8" target="_blank" rel="noopener" data-tv-id="tv_chinese_fc5deed6" data-subject="國文" data-name="第七課〈兒時記趣〉沈復" data-src="好題聯播網"><span class="name">第七課〈兒時記趣〉沈復</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=j0v9PJnzXT0" target="_blank" rel="noopener" data-tv-id="tv_chinese_f9c08ab4" data-subject="國文" data-name="第八課〈朋友相交〉琹涵" data-src="好題聯播網"><span class="name">第八課〈朋友相交〉琹涵</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=KANk9pdMNkg" target="_blank" rel="noopener" data-tv-id="tv_chinese_01b53101" data-subject="國文" data-name="第九課〈音樂家與職籃巨星〉王溢嘉" data-src="Ten叔叔的國文好好聽"><span class="name">第九課〈音樂家與職籃巨星〉王溢嘉</span><span class="watched" hidden></span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=YpQiI2DDP9A" target="_blank" rel="noopener" data-tv-id="tv_chinese_f68f1ffd" data-subject="國文" data-name="第十課〈玫瑰淚〉" data-src="YouTube 國中1上國文 L10"><span class="name">第十課〈玫瑰淚〉</span><span class="watched" hidden></span><span class="src">YouTube 國中1上國文 L10</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🧮 數學</h2><p class="sub">南一版國一上・均一教育平台逐小節影片</p><a class="row" href="https://www.junyiacademy.org/video/e8bC186Ob2o" target="_blank" rel="noopener"><span class="name">1-1 數與數線</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/a5FGAH0pFGQ?parent-topic-id=j-m7a-c01-2_y22" target="_blank" rel="noopener"><span class="name">1-2 整數的加減運算</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/DYV7BjRL8V0?parent-topic-id=n-m7-diff-tb-ch1-3" target="_blank" rel="noopener"><span class="name">1-3 整數的乘除運算</span><span class="src">均一教育平台（南一）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/05KM9ySj7Xg?parent-topic-id=n-m7-diff-tb-ch1-4" target="_blank" rel="noopener"><span class="name">1-4 指數與科學記號</span><span class="src">均一教育平台（南一）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/9iSA4kzdTOo?parent-topic-id=h-m7a-c02-1" target="_blank" rel="noopener"><span class="name">2-1 質因數分解</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/jXf93GbLbGQ?parent-topic-id=n-m7-diff-tb-ch2-2" target="_blank" rel="noopener"><span class="name">2-2 公因數與公倍數</span><span class="src">均一教育平台（南一）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/wb3kzbcHMVs" target="_blank" rel="noopener"><span class="name">2-3 分數的四則運算</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/jixkRGv_YAg" target="_blank" rel="noopener"><span class="name">2-4 指數律</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/yvwSkiQ1J_U?parent-topic-id=j-m7a-c03-1_y22" target="_blank" rel="noopener"><span class="name">3-1 以符號列式與運算</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/-HRUic8DqZI?parent-topic-id=n-m7-diff-tb-ch3-2" target="_blank" rel="noopener"><span class="name">3-2 一元一次方程式的列式與求解</span><span class="src">均一教育平台（南一）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.junyiacademy.org/video/Lmcdx7_uQM0?parent-topic-id=j-m7a-c03-4_y22" target="_blank" rel="noopener"><span class="name">3-3 一元一次方程式的應用</span><span class="src">均一教育平台</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=TveYGsIJVqw" target="_blank" rel="noopener"><span class="name">3-3 補充：應用題完整講解</span><span class="src">國高中數學急救包-鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section><h2>🧮 數學</h2><p class="sub">南一版國一上・鄧強老師逐小節影片</p><a class="row" href="https://www.youtube.com/watch?v=cpqjUlP9YPo" target="_blank" rel="noopener" data-tv-id="tv_math_fc3abdfd" data-subject="數學" data-name="1-1 數與數線" data-src="鄧強老師"><span class="name">1-1 數與數線</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=4BhVJ0uKW58" target="_blank" rel="noopener" data-tv-id="tv_math_dde66f52" data-subject="數學" data-name="1-2 整數的加減運算" data-src="鄧強老師"><span class="name">1-2 整數的加減運算</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=dgcP3P6pdRQ" target="_blank" rel="noopener" data-tv-id="tv_math_39726881" data-subject="數學" data-name="1-3 整數的乘除運算" data-src="鄧強老師"><span class="name">1-3 整數的乘除運算</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=UdROW9PkWnY" target="_blank" rel="noopener" data-tv-id="tv_math_24684159" data-subject="數學" data-name="1-4 指數與科學記號" data-src="鄧強老師"><span class="name">1-4 指數與科學記號</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=caWwZMiy098" target="_blank" rel="noopener" data-tv-id="tv_math_b53aa007" data-subject="數學" data-name="2-1 質因數分解" data-src="鄧強老師"><span class="name">2-1 質因數分解</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=Pr-kEa9mOdI" target="_blank" rel="noopener" data-tv-id="tv_math_ace19bd0" data-subject="數學" data-name="2-2 公因數與公倍數" data-src="鄧強老師"><span class="name">2-2 公因數與公倍數</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=vajHikZXuH0" target="_blank" rel="noopener" data-tv-id="tv_math_f1029ec0" data-subject="數學" data-name="2-3 分數的四則運算" data-src="鄧強老師"><span class="name">2-3 分數的四則運算</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=UdROW9PkWnY" target="_blank" rel="noopener" data-tv-id="tv_math_a2367a72" data-subject="數學" data-name="2-4 指數律" data-src="鄧強老師"><span class="name">2-4 指數律</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=iBedXmNFnSk" target="_blank" rel="noopener" data-tv-id="tv_math_b9134fbf" data-subject="數學" data-name="3-1 以符號列式與運算" data-src="鄧強老師"><span class="name">3-1 以符號列式與運算</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=tG4El1Fkvkg" target="_blank" rel="noopener" data-tv-id="tv_math_5cb1551e" data-subject="數學" data-name="3-2 一元一次方程式的列式與求解" data-src="鄧強老師"><span class="name">3-2 一元一次方程式的列式與求解</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=TveYGsIJVqw" target="_blank" rel="noopener" data-tv-id="tv_math_7a7028c2" data-subject="數學" data-name="3-3 一元一次方程式的應用" data-src="鄧強老師"><span class="name">3-3 一元一次方程式的應用</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🌏 社會</h2><p class="sub">翰林版國一上・地理／歷史／公民</p><a class="row" href="https://www.youtube.com/watch?v=_w7I1zDEfZc" target="_blank" rel="noopener"><span class="name">地理 1 認識位置與地圖</span><span class="src">YouTube 5A聽叔</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=ul9_d767IzE" target="_blank" rel="noopener"><span class="name">地理 2 世界中的臺灣</span><span class="src">YouTube 七上地理系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=wWnDpnkEjvg&amp;list=PLDfQrsmtJNMs" target="_blank" rel="noopener"><span class="name">地理 3 地形</span><span class="src">YouTube 七上地理系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=W-FelSQ-lZU" target="_blank" rel="noopener"><span class="name">地理 4 海岸與島嶼</span><span class="src">YouTube 七上地理系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=JUZLcWJgM7c" target="_blank" rel="noopener"><span class="name">地理 5 天氣與氣候</span><span class="src">彤妤老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=Dq4UHpNBcFk" target="_blank" rel="noopener"><span class="name">地理 6 水文</span><span class="src">YouTube 七上地理系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=xrcRrFCRbHw" target="_blank" rel="noopener"><span class="name">歷史 1 史前臺灣與原住民族文化</span><span class="src">YouTube 七上歷史系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=fI5yRCP1ug8&amp;list=PLVpw6c5XK6KE" target="_blank" rel="noopener"><span class="name">歷史 2 大航海時代各方勢力的競逐</span><span class="src">YouTube 七上歷史系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=EUWmimOQz48" target="_blank" rel="noopener"><span class="name">歷史 3 原住民與外來者的接觸</span><span class="src">YouTube 國一上歷史第3課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=n6LOD-0gnQU&amp;list=PLVpw6c5XK6KE" target="_blank" rel="noopener"><span class="name">歷史 4 清帝國統治政策的變遷</span><span class="src">YouTube 七上歷史系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=g07sfJ8fOZ0&amp;list=PLVpw6c5XK6KE" target="_blank" rel="noopener"><span class="name">歷史 5 清帝國時期農商業的發展</span><span class="src">YouTube 七上歷史系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=LTpU9pWINA8" target="_blank" rel="noopener"><span class="name">歷史 6 清帝國時期社會文化的變遷</span><span class="src">YouTube 七上歷史系列</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/embed/26MwnMtclYU?feature=oembed" target="_blank" rel="noopener"><span class="name">公民 1 公民與公民德性</span><span class="src">公民叮</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=wT-vUWWDO2g" target="_blank" rel="noopener"><span class="name">公民 2 權利與校園生活</span><span class="src">Ten叔叔的公民好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=JLkaQHhngNk" target="_blank" rel="noopener"><span class="name">公民 3 家庭生活</span><span class="src">YouTube 國一上公民第3課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=Zgwu0SjTP_E" target="_blank" rel="noopener"><span class="name">公民 4 平權家庭</span><span class="src">典陸教育・變遷中的家庭</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=qfF_tpzyBD4" target="_blank" rel="noopener"><span class="name">公民 5 原住民族部落與公民參與</span><span class="src">Ten叔叔的公民好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=pGooXDxpeDQ" target="_blank" rel="noopener"><span class="name">公民 6 普世人權與人性尊嚴</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section><h2>🌏 社會</h2><p class="sub">翰林版國一上・地理／歷史／公民</p><a class="row" href="https://www.youtube.com/watch?v=t3fSKnjDcTY" target="_blank" rel="noopener" data-tv-id="tv_social_6e852904" data-subject="社會" data-name="地理 1 認識位置與地圖" data-src="港港社會（段考重點整理）"><span class="name">地理 1 認識位置與地圖</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=t3fSKnjDcTY" target="_blank" rel="noopener" data-tv-id="tv_social_985ea2f1" data-subject="社會" data-name="地理 2 世界中的臺灣" data-src="港港社會（段考重點整理）"><span class="name">地理 2 世界中的臺灣</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=41GvmnN2DjU" target="_blank" rel="noopener" data-tv-id="tv_social_85b695fc" data-subject="社會" data-name="地理 3 地形" data-src="港港社會（段考重點整理）"><span class="name">地理 3 地形</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=41GvmnN2DjU" target="_blank" rel="noopener" data-tv-id="tv_social_2458a936" data-subject="社會" data-name="地理 4 海岸與島嶼" data-src="港港社會（段考重點整理）"><span class="name">地理 4 海岸與島嶼</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=YFY4X1d_jHk" target="_blank" rel="noopener" data-tv-id="tv_social_7054a7f2" data-subject="社會" data-name="地理 5 天氣與氣候" data-src="港港社會（段考重點整理）"><span class="name">地理 5 天氣與氣候</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=YFY4X1d_jHk" target="_blank" rel="noopener" data-tv-id="tv_social_8af908ca" data-subject="社會" data-name="地理 6 水文" data-src="港港社會（段考重點整理）"><span class="name">地理 6 水文</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=r7jxhxJKeI4" target="_blank" rel="noopener" data-tv-id="tv_social_dff57aeb" data-subject="社會" data-name="歷史 1 史前臺灣與原住民族文化" data-src="宜蓉的歷史課"><span class="name">歷史 1 史前臺灣與原住民族文化</span><span class="watched" hidden></span><span class="src">宜蓉的歷史課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=rDFL6yHjTfA" target="_blank" rel="noopener" data-tv-id="tv_social_039da784" data-subject="社會" data-name="歷史 2 大航海時代各方勢力的競逐" data-src="宜蓉的歷史課"><span class="name">歷史 2 大航海時代各方勢力的競逐</span><span class="watched" hidden></span><span class="src">宜蓉的歷史課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=jNYpK51_NU4" target="_blank" rel="noopener" data-tv-id="tv_social_f9d7163a" data-subject="社會" data-name="歷史 3 原住民與外來者的接觸" data-src="宜蓉的歷史課"><span class="name">歷史 3 原住民與外來者的接觸</span><span class="watched" hidden></span><span class="src">宜蓉的歷史課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=OIwhRECD03o" target="_blank" rel="noopener" data-tv-id="tv_social_1ea84da1" data-subject="社會" data-name="歷史 4 清帝國統治政策的變遷" data-src="宜蓉的歷史課"><span class="name">歷史 4 清帝國統治政策的變遷</span><span class="watched" hidden></span><span class="src">宜蓉的歷史課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=QrjRj4v-_UI" target="_blank" rel="noopener" data-tv-id="tv_social_094bef2a" data-subject="社會" data-name="歷史 5 清帝國時期農商業的發展" data-src="宜蓉的歷史課"><span class="name">歷史 5 清帝國時期農商業的發展</span><span class="watched" hidden></span><span class="src">宜蓉的歷史課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=pyAgN6zmcpE" target="_blank" rel="noopener" data-tv-id="tv_social_1b6e3371" data-subject="社會" data-name="歷史 6 清帝國時期社會文化的變遷" data-src="宜蓉的歷史課"><span class="name">歷史 6 清帝國時期社會文化的變遷</span><span class="watched" hidden></span><span class="src">宜蓉的歷史課</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=2uWWTmrMtUI" target="_blank" rel="noopener" data-tv-id="tv_social_23c1661a" data-subject="社會" data-name="公民 1 公民與公民德性" data-src="港港社會（段考重點整理）"><span class="name">公民 1 公民與公民德性</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=GRa-VGhZPTc" target="_blank" rel="noopener" data-tv-id="tv_social_bc1e00a7" data-subject="社會" data-name="公民 2 權利與校園生活" data-src="港港社會（段考重點整理）"><span class="name">公民 2 權利與校園生活</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=nIxL1cu7A4M" target="_blank" rel="noopener" data-tv-id="tv_social_c382df22" data-subject="社會" data-name="公民 3 家庭生活" data-src="港港社會（段考重點整理）"><span class="name">公民 3 家庭生活</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=nIxL1cu7A4M" target="_blank" rel="noopener" data-tv-id="tv_social_a202e722" data-subject="社會" data-name="公民 4 平權家庭" data-src="港港社會（段考重點整理）"><span class="name">公民 4 平權家庭</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=GRa-VGhZPTc" target="_blank" rel="noopener" data-tv-id="tv_social_4606687c" data-subject="社會" data-name="公民 5 原住民族部落與公民參與" data-src="港港社會（段考重點整理）"><span class="name">公民 5 原住民族部落與公民參與</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=2uWWTmrMtUI" target="_blank" rel="noopener" data-tv-id="tv_social_e5469dd5" data-subject="社會" data-name="公民 6 普世人權與人性尊嚴" data-src="港港社會（段考重點整理）"><span class="name">公民 6 普世人權與人性尊嚴</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🔬 自然</h2><p class="sub">南一版國一上・逐小節</p><a class="row" href="https://www.youtube.com/watch?v=CZui7CSGG4E" target="_blank" rel="noopener"><span class="name">1-1 探究自然的方法</span><span class="src">欸！愛說生物</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=OtWw4js0KY0" target="_blank" rel="noopener"><span class="name">1-2 生命現象與細胞的發現</span><span class="src">YouTube 七上生物</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=ZBSzrl78FBg" target="_blank" rel="noopener"><span class="name">1-3 細胞的型態與構造</span><span class="src">劉翔自然</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=SHstc7GmCow&amp;list=PLOC9pG9M4uPg" target="_blank" rel="noopener"><span class="name">1-4 細胞的組成與物質進出方式</span><span class="src">YouTube 七上生物</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=1pu-7GYE2D8" target="_blank" rel="noopener"><span class="name">1-5 生物體的組成層次</span><span class="src">劉維自然</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=A4DnxfU9ORk" target="_blank" rel="noopener"><span class="name">2-1 食物中的養分</span><span class="src">YouTube 國一生物</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=Mo6FUKj-hvo" target="_blank" rel="noopener"><span class="name">2-2 酵素</span><span class="src">問號星球</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=MyLbBQg1lkc" target="_blank" rel="noopener"><span class="name">2-3 植物如何製造養分</span><span class="src">劉翔自然</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=gi7Hyc0pwwg" target="_blank" rel="noopener"><span class="name">2-4 人體如何獲得養分</span><span class="src">YouTube 國一上自然 2-4</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=I7otBg-5_zY" target="_blank" rel="noopener"><span class="name">3-1 植物的運輸構造</span><span class="src">王老麻辣說</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=hTSQ6AiMXDY" target="_blank" rel="noopener"><span class="name">3-2 人體的循環</span><span class="src">問號星球</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=7JjBgePtIgw" target="_blank" rel="noopener"><span class="name">3-3 人體的防禦</span><span class="src">YouTube 國一上自然 3-3</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=8lZ-Hm7VRbI" target="_blank" rel="noopener"><span class="name">4-1 神經系統</span><span class="src">劉翔自然</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=gcQdm--Og04" target="_blank" rel="noopener"><span class="name">4-2 內分泌系統</span><span class="src">劉翔自然</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=qIpguwo4gbI" target="_blank" rel="noopener"><span class="name">4-3 植物的感應</span><span class="src">YouTube 國一上生物</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=G7nnOhBgqmM" target="_blank" rel="noopener"><span class="name">5-1 呼吸與氣體的恆定</span><span class="src">韓斯頭殼Hanstalk（12:54起）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=spGq30mfDA4" target="_blank" rel="noopener"><span class="name">5-2 血糖的恆定</span><span class="src">劉維自然</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=E8aIaLOlYAw" target="_blank" rel="noopener"><span class="name">5-3 排泄與水分的恆定</span><span class="src">張囧的自然小教室</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=y3VWXBX-fnk" target="_blank" rel="noopener"><span class="name">5-4 體溫的恆定</span><span class="src">欸！愛說生物</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section><h2>🔬 自然</h2><p class="sub">南一版國一上・逐小節</p><a class="row" href="https://www.youtube.com/watch?v=4T45uH7PHGk" target="_blank" rel="noopener" data-tv-id="tv_science_ed9e159a" data-subject="自然" data-name="1-1 探究自然的方法" data-src="曾鋒老師"><span class="name">1-1 探究自然的方法</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=I98ByAIuNPk" target="_blank" rel="noopener" data-tv-id="tv_science_ba5bb709" data-subject="自然" data-name="1-2 生命現象與細胞的發現" data-src="曾鋒老師"><span class="name">1-2 生命現象與細胞的發現</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=w4KGFu4rvHw" target="_blank" rel="noopener" data-tv-id="tv_science_e910936a" data-subject="自然" data-name="1-3 細胞的型態與構造" data-src="曾鋒老師"><span class="name">1-3 細胞的型態與構造</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=F4EwkzPNL0A" target="_blank" rel="noopener" data-tv-id="tv_science_ac5a4456" data-subject="自然" data-name="1-4 細胞的組成與物質進出方式" data-src="曾鋒老師"><span class="name">1-4 細胞的組成與物質進出方式</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=vwbtYfHf0QI" target="_blank" rel="noopener" data-tv-id="tv_science_e11aba9b" data-subject="自然" data-name="1-5 生物體的組成層次" data-src="曾鋒老師"><span class="name">1-5 生物體的組成層次</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=qMjAw4ltk2I" target="_blank" rel="noopener" data-tv-id="tv_science_af7a0a19" data-subject="自然" data-name="2-1 食物中的養分" data-src="曾鋒老師"><span class="name">2-1 食物中的養分</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=-M4d5KBzr_s" target="_blank" rel="noopener" data-tv-id="tv_science_0bc2f3bd" data-subject="自然" data-name="2-2 酵素" data-src="曾鋒老師"><span class="name">2-2 酵素</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=RnHDrHZ8e7c" target="_blank" rel="noopener" data-tv-id="tv_science_cadaec09" data-subject="自然" data-name="2-3 植物如何製造養分" data-src="曾鋒老師"><span class="name">2-3 植物如何製造養分</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=YPGswAdVXng" target="_blank" rel="noopener" data-tv-id="tv_science_9eb53e45" data-subject="自然" data-name="2-4 人體如何獲得養分" data-src="曾鋒老師"><span class="name">2-4 人體如何獲得養分</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=8e8i1xKX5Mw" target="_blank" rel="noopener" data-tv-id="tv_science_dcbae3fd" data-subject="自然" data-name="3-1 植物的運輸構造" data-src="曾鋒老師"><span class="name">3-1 植物的運輸構造</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=1iHD01IbYgY" target="_blank" rel="noopener" data-tv-id="tv_science_689abc5c" data-subject="自然" data-name="3-2 人體的循環" data-src="曾鋒老師"><span class="name">3-2 人體的循環</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=idn0CrObD2Y" target="_blank" rel="noopener" data-tv-id="tv_science_c2956f4f" data-subject="自然" data-name="3-3 人體的防禦" data-src="曾鋒老師"><span class="name">3-3 人體的防禦</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=oo4ZOwjnwJw" target="_blank" rel="noopener" data-tv-id="tv_science_db37a96b" data-subject="自然" data-name="4-1 神經系統" data-src="曾鋒老師"><span class="name">4-1 神經系統</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=LGG8_gDS_Ow" target="_blank" rel="noopener" data-tv-id="tv_science_c437e47a" data-subject="自然" data-name="4-2 內分泌系統" data-src="曾鋒老師"><span class="name">4-2 內分泌系統</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=LqtQ4tZ8-8o" target="_blank" rel="noopener" data-tv-id="tv_science_ccafe484" data-subject="自然" data-name="4-3 植物的感應" data-src="曾鋒老師"><span class="name">4-3 植物的感應</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=QNVuUekrGzw" target="_blank" rel="noopener" data-tv-id="tv_science_62755897" data-subject="自然" data-name="5-1 呼吸與氣體的恆定" data-src="曾鋒老師"><span class="name">5-1 呼吸與氣體的恆定</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=Oyb5TtUwSXU" target="_blank" rel="noopener" data-tv-id="tv_science_f7e7d80b" data-subject="自然" data-name="5-2 血糖的恆定" data-src="曾鋒老師"><span class="name">5-2 血糖的恆定</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=oXZyTKRT_w8" target="_blank" rel="noopener" data-tv-id="tv_science_e2d18c0a" data-subject="自然" data-name="5-3 排泄與水分的恆定" data-src="曾鋒老師"><span class="name">5-3 排泄與水分的恆定</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=l5fhj8ErZ_Q" target="_blank" rel="noopener" data-tv-id="tv_science_1b9e2a1e" data-subject="自然" data-name="5-4 體溫的恆定" data-src="曾鋒老師"><span class="name">5-4 體溫的恆定</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🔤 英文</h2><p class="sub">翰林版國一上・逐單元</p><a class="row" href="https://www.youtube.com/watch?v=PGCYNewMqGk" target="_blank" rel="noopener"><span class="name">Starter Unit 打招呼與自我介紹</span><span class="src">好想講英文</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=LF1tTdSN_E0" target="_blank" rel="noopener"><span class="name">Unit 1 Who&#x27;s That Handsome Boy?</span><span class="src">Charlene老師文法教室</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=DYD4ggvl0qM" target="_blank" rel="noopener"><span class="name">Unit 2 What Are Those?</span><span class="src">Charlene老師文法教室（翰林第2課）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=nRah9ULRqmY" target="_blank" rel="noopener"><span class="name">Unit 3 Open the Magic Door</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=DRo5pN1Yp7g" target="_blank" rel="noopener"><span class="name">Unit 4 What Time Is the Concert?</span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=HDKNWV4OkoE&amp;list=PLtuOxBK-eL5kvCMYc8Mrc1aYiaGVpLYPQ&amp;index=5" target="_blank" rel="noopener"><span class="name">Unit 5 What&#x27;s the Date?</span><span class="src">Ten叔叔的英文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
-<a class="row" href="https://www.youtube.com/watch?v=EdhvxHJRY2Y" target="_blank" rel="noopener"><span class="name">Unit 6 There Are Some Elephants over There</span><span class="src">Charlene老師（翰林第6課）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section><h2>🔤 英文</h2><p class="sub">翰林版國一上・逐單元</p><a class="row" href="https://www.youtube.com/watch?v=PGCYNewMqGk" target="_blank" rel="noopener" data-tv-id="tv_english_e92fd0a6" data-subject="英文" data-name="Starter Unit 打招呼與自我介紹" data-src="好想講英文"><span class="name">Starter Unit 打招呼與自我介紹</span><span class="watched" hidden></span><span class="src">好想講英文</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=LF1tTdSN_E0" target="_blank" rel="noopener" data-tv-id="tv_english_92014ee9" data-subject="英文" data-name="Unit 1 Who&#x27;s That Handsome Boy?" data-src="Charlene老師文法教室"><span class="name">Unit 1 Who&#x27;s That Handsome Boy?</span><span class="watched" hidden></span><span class="src">Charlene老師文法教室</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=DYD4ggvl0qM" target="_blank" rel="noopener" data-tv-id="tv_english_09c57c33" data-subject="英文" data-name="Unit 2 What Are Those?" data-src="Charlene老師文法教室（翰林第2課）"><span class="name">Unit 2 What Are Those?</span><span class="watched" hidden></span><span class="src">Charlene老師文法教室（翰林第2課）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=nRah9ULRqmY" target="_blank" rel="noopener" data-tv-id="tv_english_41b35730" data-subject="英文" data-name="Unit 3 Open the Magic Door" data-src="好題聯播網"><span class="name">Unit 3 Open the Magic Door</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=DRo5pN1Yp7g" target="_blank" rel="noopener" data-tv-id="tv_english_acf8d1a6" data-subject="英文" data-name="Unit 4 What Time Is the Concert?" data-src="好題聯播網"><span class="name">Unit 4 What Time Is the Concert?</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=rHGxY3e--hs" target="_blank" rel="noopener" data-tv-id="tv_english_u5p1" data-subject="英文" data-name="Unit 5 What&#x27;s the Date?（Part 1 單字）" data-src="圖解聽著學（翰版單字解析）"><span class="name">Unit 5 What&#x27;s the Date?（Part 1 單字）</span><span class="watched" hidden></span><span class="src">圖解聽著學（翰版單字解析）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=L4bsX__TDaw" target="_blank" rel="noopener" data-tv-id="tv_english_0d1d820c" data-subject="英文" data-name="Unit 5 What&#x27;s the Date?（Part 2 文法）" data-src="圖解聽著學（翰版文法整理）"><span class="name">Unit 5 What&#x27;s the Date?（Part 2 文法）</span><span class="watched" hidden></span><span class="src">圖解聽著學（翰版文法整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<a class="row" href="https://www.youtube.com/watch?v=EdhvxHJRY2Y" target="_blank" rel="noopener" data-tv-id="tv_english_ffe96ea2" data-subject="英文" data-name="Unit 6 There Are Some Elephants over There" data-src="Charlene老師（翰林第6課）"><span class="name">Unit 6 There Are Some Elephants over There</span><span class="watched" hidden></span><span class="src">Charlene老師（翰林第6課）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
 
+
+<div id="tvModal" role="dialog" aria-modal="true">
+ <div class="tvbox">
+  <button class="tvclose" id="tvCloseBtn" aria-label="關閉">✕</button>
+  <h3 id="tvTitle"></h3>
+  <div class="tvmeta" id="tvMeta"></div>
+  <div class="tvmedia" id="tvMedia"></div>
+  <div class="tvtimer"><span class="clock" id="tvClock">00:00</span><span class="tvhint" id="tvHint"></span></div>
+  <div class="tvbtns">
+    <button class="tvbtn primary" id="tvFinishBtn">✅ 看完了，結束計時</button>
+    <a class="tvbtn ghost" id="tvDirectLink" target="_blank" rel="noopener">直接開啟原連結（不計時）</a>
+  </div>
+ </div>
+</div>
+<script src="https://www.youtube.com/iframe_api" async></script>
 <footer>影片來源：好題聯播網、Ten叔叔、均一教育平台等公開教學資源<br>內容以學校課本與老師教學為準</footer>
-</div></body></html>
+</div>
+<script>
+(function(){
+"use strict";
+// 與 learning.html 相同的 Google Apps Script（同一份試算表）
+var DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbz3m0pLFwnyLiIznVy8j3fSxcB-6PCHV09HPIcU0pLfF1Wlh83dawuigfERJm-XvBRg/exec";
+var GAS_URL_KEY = "annie_learning_gas_url_v2"; // learning.html 存的設定（同 origin 共用）
+var TV_KEY = "annie_teaching_videos_v1";
+
+function getTodayDateStr(now){
+  var d = now ? new Date(now) : new Date();
+  return d.getFullYear() + "-" + String(d.getMonth()+1).padStart(2,"0") + "-" + String(d.getDate()).padStart(2,"0");
+}
+function normalizeDateStr(val){
+  if(!val) return "";
+  var str = String(val).trim();
+  if(/^\d{4}-\d{2}-\d{2}$/.test(str)) return str;
+  var m = str.match(/^(\d{4})\/(\d{1,2})\/(\d{1,2})/);
+  if(m) return m[1]+"-"+m[2].padStart(2,"0")+"-"+m[3].padStart(2,"0");
+  var d = new Date(str);
+  if(!isNaN(d.getTime())) return getTodayDateStr(d);
+  return str;
+}
+function formatDuration(totalSeconds){
+  var sec = Math.max(0, Math.floor(Number(totalSeconds)||0));
+  if(sec===0) return "0 分鐘";
+  var mins = Math.floor(sec/60), rem = sec%60;
+  if(mins===0) return rem+" 秒";
+  if(rem===0) return mins+" 分鐘";
+  return mins+" 分 "+rem+" 秒";
+}
+function formatClock(sec){
+  sec = Math.max(0, Math.floor(sec));
+  var h = Math.floor(sec/3600), m = String(Math.floor((sec%3600)/60)).padStart(2,"0"), s = String(sec%60).padStart(2,"0");
+  return h>0 ? h+":"+m+":"+s : m+":"+s;
+}
+function extractYouTubeId(url){
+  var m = String(url||"").match(/(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/);
+  return m ? m[1] : null;
+}
+
+// ---- 本機今日紀錄（跨日歸零，比照 learning.html）----
+function loadState(){
+  var today = getTodayDateStr();
+  try{
+    var raw = localStorage.getItem(TV_KEY);
+    if(raw){
+      var st = JSON.parse(raw);
+      if(st && st.date === today && st.seconds) return st;
+    }
+  }catch(e){}
+  return {date: today, seconds: {}};
+}
+function saveState(){ try{ localStorage.setItem(TV_KEY, JSON.stringify(state)); }catch(e){} }
+var state = loadState();
+
+// ---- 合併邏輯（純函式，可測試）----
+// cloud: {data: resources, history: dailyHistory}；lessons: [{id,subject,name,src,url}]
+// localSeconds: {tv_id: 今日累計秒數}
+// 安全原則：非 tv_ 資源原樣保留；tv_ 只增不減（取雲端與本機較大值，避免重送/多裝置覆蓋）；
+// 雲端 history 無今日紀錄且有舊紀錄 = 跨日，比照 learning.html 先把全部 focusSeconds/completed 歸零再合併。
+function mergeIntoCloud(cloud, lessons, localSeconds, todayStr){
+  var resources = (Array.isArray(cloud.data) ? cloud.data : []).map(function(r){ return Object.assign({}, r); });
+  var history = (Array.isArray(cloud.history) ? cloud.history : []).map(function(h){
+    var c = Object.assign({}, h); c.date = normalizeDateStr(c.date); return c;
+  });
+  var hasToday = history.some(function(h){ return h.date === todayStr; });
+  if(!hasToday && history.length > 0){
+    resources.forEach(function(r){ r.completed = false; r.focusSeconds = 0; });
+  }
+  lessons.forEach(function(les){
+    var sec = Math.floor(Number(localSeconds[les.id]) || 0);
+    if(sec <= 0) return;
+    var idx = resources.findIndex(function(r){ return r.id === les.id; });
+    if(idx === -1){
+      resources.push({
+        id: les.id,
+        subject: les.subject,
+        title: "教學影片｜" + les.subject + " " + les.name,
+        type: "video",
+        url: les.url,
+        description: "教學影片入口・" + (les.src || ""),
+        duration: 0,
+        completed: false,
+        notes: "",
+        focusSeconds: sec
+      });
+    }else{
+      var r = resources[idx];
+      r.subject = les.subject;
+      r.title = "教學影片｜" + les.subject + " " + les.name;
+      r.type = "video";
+      r.url = les.url;
+      if(!r.description) r.description = "教學影片入口・" + (les.src || "");
+      if(r.duration === undefined) r.duration = 0;
+      if(r.notes === undefined) r.notes = "";
+      if(r.completed === undefined) r.completed = false;
+      r.focusSeconds = Math.max(Math.floor(Number(r.focusSeconds)||0), sec);
+    }
+  });
+  // 今日 history 快照依全部 resources 重算（欄位比照 learning.html updateTodayHistorySnapshot）
+  var completedItems = resources.filter(function(r){ return r.completed; });
+  var entry = {
+    date: todayStr,
+    completedCount: completedItems.length,
+    totalCount: resources.length,
+    focusSeconds: resources.reduce(function(sum,r){ return sum + (Number(r.focusSeconds)||0); }, 0),
+    completedTitles: completedItems.map(function(r){ return "["+r.subject+"] "+r.title; }).join("、")
+  };
+  var hi = history.findIndex(function(h){ return h.date === todayStr; });
+  if(hi !== -1) history[hi] = entry; else history.unshift(entry);
+  history.sort(function(a,b){ return b.date.localeCompare(a.date); });
+  return {action: "syncAll", data: resources, history: history};
+}
+
+function getGasUrl(){
+  try{ return (localStorage.getItem(GAS_URL_KEY) || DEFAULT_GAS_URL || "").trim(); }
+  catch(e){ return DEFAULT_GAS_URL; }
+}
+function setBadge(cls, text){
+  var el = document.getElementById("tvSyncBadge");
+  if(el){ el.className = "syncbadge " + cls; el.textContent = text; }
+}
+function collectLessons(){
+  return Array.prototype.map.call(document.querySelectorAll("a.row[data-tv-id]"), function(a){
+    return {id: a.dataset.tvId, subject: a.dataset.subject, name: a.dataset.name,
+            src: a.dataset.src, url: a.getAttribute("href")};
+  });
+}
+var syncing = false, syncQueued = false;
+function syncToCloud(){
+  var total = Object.values(state.seconds).reduce(function(a,b){return a+(Number(b)||0);},0);
+  if(total <= 0){ setBadge("", "今日尚無觀看紀錄"); return Promise.resolve(false); }
+  if(syncing){ syncQueued = true; return Promise.resolve(false); }
+  syncing = true;
+  setBadge("", "雲端同步中...");
+  var url = getGasUrl();
+  // 先拉雲端，拉成功才合併回傳；任何失敗都只留本機，絕不用空資料覆蓋
+  return fetch(url + "?action=getAll&t=" + Date.now())
+    .then(function(res){ return res.json(); })
+    .then(function(result){
+      if(!result || result.status !== "success" || !Array.isArray(result.data) || !Array.isArray(result.history)){
+        throw new Error("getAll 回傳格式不符");
+      }
+      var payload = mergeIntoCloud(result, collectLessons(), state.seconds, getTodayDateStr());
+      return fetch(url, {
+        method: "POST",
+        headers: {"Content-Type": "text/plain;charset=utf-8"},
+        body: JSON.stringify(payload)
+      }).then(function(res){ return res.json(); });
+    })
+    .then(function(result){
+      if(!result || result.status !== "success") throw new Error("syncAll 失敗");
+      setBadge("ok", "✓ 已同步到學習紀錄");
+      return true;
+    })
+    .catch(function(err){
+      console.error(err);
+      setBadge("err", "同步失敗（已存本機，下次開啟再同步）");
+      return false;
+    })
+    .then(function(ok){
+      syncing = false;
+      if(syncQueued){ syncQueued = false; syncToCloud(); }
+      return ok;
+    });
+}
+
+// ---- 顯示 ----
+function renderWatched(){
+  var total = 0;
+  document.querySelectorAll("a.row[data-tv-id]").forEach(function(a){
+    var sec = Math.floor(Number(state.seconds[a.dataset.tvId]) || 0);
+    total += sec;
+    var w = a.querySelector(".watched");
+    if(w){
+      if(sec > 0){ w.hidden = false; w.textContent = "今日已看 " + formatDuration(sec); }
+      else w.hidden = true;
+    }
+  });
+  var el = document.getElementById("tvTodayTotal");
+  if(el) el.textContent = formatDuration(total);
+}
+
+// ---- 計時與學習視窗 ----
+var active = null; // {id,url,subject,name,src}
+var sessionSeconds = 0, timerInterval = null, timerLastTickMs = null;
+var ytPlayer = null, pendingYtId = null, ytFallbackTimeout = null, ytApiReady = false;
+
+window.onYouTubeIframeAPIReady = function(){
+  ytApiReady = true;
+  if(pendingYtId && active){ var v = pendingYtId; pendingYtId = null; mountYouTubePlayer(v); }
+};
+function tick(){
+  if(!timerLastTickMs) return;
+  var now = Date.now();
+  var delta = Math.floor((now - timerLastTickMs)/1000);
+  if(delta <= 0) return;
+  timerLastTickMs += delta*1000;
+  sessionSeconds += delta;
+  document.getElementById("tvClock").textContent = formatClock(sessionSeconds);
+}
+function startTimer(hint){
+  if(hint) document.getElementById("tvHint").textContent = hint;
+  if(timerInterval) return;
+  timerLastTickMs = Date.now();
+  timerInterval = setInterval(tick, 1000);
+}
+function stopTimer(hint){
+  if(timerInterval){ tick(); clearInterval(timerInterval); timerInterval = null; }
+  timerLastTickMs = null;
+  if(hint) document.getElementById("tvHint").textContent = hint;
+}
+document.addEventListener("visibilitychange", function(){
+  if(!document.hidden && timerInterval) tick();
+});
+function destroyYouTubePlayer(){
+  clearTimeout(ytFallbackTimeout); ytFallbackTimeout = null; pendingYtId = null;
+  if(ytPlayer && typeof ytPlayer.destroy === "function"){ try{ ytPlayer.destroy(); }catch(e){} }
+  ytPlayer = null;
+}
+function mountYouTubePlayer(ytId){
+  clearTimeout(ytFallbackTimeout);
+  if(!document.getElementById("ytPlayerMount") || !window.YT || !window.YT.Player) return;
+  var playerVars = {rel: 0};
+  if(window.location.protocol.indexOf("http") === 0) playerVars.origin = window.location.origin;
+  ytPlayer = new YT.Player("ytPlayerMount", {
+    host: "https://www.youtube-nocookie.com",
+    videoId: ytId, width: "100%", height: "100%", playerVars: playerVars,
+    events: { onStateChange: function(event){
+      if(event.data === YT.PlayerState.PLAYING) startTimer("🎬 影片播放中・自動計時中");
+      else if(event.data === YT.PlayerState.PAUSED) stopTimer("⏸ 影片已暫停・計時暫停");
+      else if(event.data === YT.PlayerState.ENDED) stopTimer("✅ 影片播放完畢・計時暫停");
+      else if(event.data === YT.PlayerState.BUFFERING) stopTimer("⏳ 載入中・計時暫停");
+    }}
+  });
+}
+function openLesson(a){
+  active = {id: a.dataset.tvId, subject: a.dataset.subject, name: a.dataset.name,
+            src: a.dataset.src, url: a.getAttribute("href")};
+  sessionSeconds = 0;
+  destroyYouTubePlayer();
+  document.getElementById("tvTitle").textContent = active.subject + "｜" + active.name;
+  var already = Math.floor(Number(state.seconds[active.id]) || 0);
+  document.getElementById("tvMeta").textContent = (active.src || "") +
+    (already > 0 ? "・今日已看 " + formatDuration(already) : "");
+  document.getElementById("tvDirectLink").href = active.url;
+  document.getElementById("tvClock").textContent = "00:00";
+  document.getElementById("tvModal").classList.add("open");
+  var media = document.getElementById("tvMedia");
+  var ytId = extractYouTubeId(active.url);
+  if(ytId){
+    media.innerHTML = '<div id="ytPlayerMount" style="position:absolute;inset:0"></div>';
+    document.getElementById("tvHint").textContent = "🎬 點擊播放影片即自動開始計時，暫停就停";
+    if(ytApiReady && window.YT && window.YT.Player) mountYouTubePlayer(ytId);
+    else{
+      pendingYtId = ytId;
+      ytFallbackTimeout = setTimeout(function(){
+        if(!ytPlayer && active){
+          pendingYtId = null;
+          media.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + ytId +
+            '?rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+          startTimer("⏱️ 已開啟影片・自動計時中");
+        }
+      }, 3000);
+    }
+  }else{
+    media.innerHTML = '<div class="tvfallback"><div style="font-size:2.4rem">🌐</div>' +
+      '<div>這支影片在外部網站播放（' + (active.src || "外部連結") + '）<br>點下面按鈕前往，開啟即開始計時；看完回來按「看完了」結束。</div>' +
+      '<a class="tvbtn primary" id="tvGoBtn" href="' + active.url + '" target="_blank" rel="noopener">🚀 前往觀看</a></div>';
+    document.getElementById("tvHint").textContent = "尚未開始計時";
+    document.getElementById("tvGoBtn").addEventListener("click", function(){
+      startTimer("📖 外部網站觀看中・自動計時中，回來按「看完了」結束");
+    });
+  }
+}
+function finalizeSession(){
+  stopTimer();
+  if(active && sessionSeconds > 0){
+    // 跨日保護：若日期已變，舊日秒數不計入新的一天（比照跨日歸零）
+    if(state.date !== getTodayDateStr()) state = {date: getTodayDateStr(), seconds: {}};
+    state.seconds[active.id] = (Number(state.seconds[active.id]) || 0) + sessionSeconds;
+    sessionSeconds = 0;
+    saveState();
+    renderWatched();
+    return true;
+  }
+  sessionSeconds = 0;
+  return false;
+}
+function closeLesson(){
+  var had = finalizeSession();
+  destroyYouTubePlayer();
+  document.getElementById("tvMedia").innerHTML = "";
+  document.getElementById("tvModal").classList.remove("open");
+  active = null;
+  if(had) syncToCloud();
+}
+document.querySelectorAll("a.row[data-tv-id]").forEach(function(a){
+  a.addEventListener("click", function(ev){
+    if(ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return; // 保留開新分頁
+    ev.preventDefault();
+    openLesson(a);
+  });
+});
+document.getElementById("tvCloseBtn").addEventListener("click", closeLesson);
+document.getElementById("tvFinishBtn").addEventListener("click", closeLesson);
+document.getElementById("tvModal").addEventListener("click", function(ev){
+  if(ev.target === this) closeLesson();
+});
+window.addEventListener("pagehide", function(){
+  if(active) finalizeSession(); // 只存本機，下次開啟自動同步
+});
+
+// 測試掛鉤（不影響使用）
+window.__tvTest = {mergeIntoCloud: mergeIntoCloud, extractYouTubeId: extractYouTubeId,
+  formatDuration: formatDuration, normalizeDateStr: normalizeDateStr, getTodayDateStr: getTodayDateStr};
+
+renderWatched();
+saveState(); // 寫入今日日期（跨日歸零後的新狀態）
+// 本機已有今日紀錄時，開啟頁面即嘗試合併同步（idempotent，只增不減）
+syncToCloud();
+})();
+</script>
+</body></html>
