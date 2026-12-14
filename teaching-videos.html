@@ -1,53 +1,82 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Annie 的教學影片入口</title>
+<title>Annie的每日學習天地</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#fdf6ec;color:#333}
-.wrap{max-width:720px;margin:0 auto;padding:20px 16px 40px}
-h1{font-size:26px;margin:8px 0 4px}
-.intro{background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 2px 10px rgba(0,0,0,.06);line-height:1.7}
-.intro a{color:#e07b39;font-weight:700;text-decoration:none}
-.legend{font-size:13px;color:#888;margin-top:8px}
-section{margin-top:26px}h2{font-size:20px;margin:0 0 2px}.sub{color:#999;font-size:13px;margin:0 0 10px}
-.row{display:flex;align-items:center;gap:8px;background:#fff;border-radius:12px;padding:13px 14px;margin-bottom:8px;text-decoration:none;color:#333;box-shadow:0 1px 5px rgba(0,0,0,.05)}
-.row:active{transform:scale(.99)}
-.name{flex:1;font-size:15px;line-height:1.4}
-.src{font-size:12px;color:#999;text-align:right;max-width:38%}
-.badge{font-size:11px;padding:2px 8px;border-radius:99px;white-space:nowrap}
-.go{font-size:13px;color:#e07b39;font-weight:700;white-space:nowrap}
-footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1.8}
-
-.todaybar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff7e8;border:1px solid #f3ddba;border-radius:14px;padding:12px 16px;margin-top:14px;font-size:15px}
-.todaybar b{color:#e07b39;font-size:18px}
-.syncbadge{margin-left:auto;font-size:12px;color:#999}
-.syncbadge.ok{color:#1d7a3a}.syncbadge.err{color:#c0392b}
-.watched{font-size:12px;color:#1d7a3a;background:#e8f6ec;padding:2px 8px;border-radius:99px;white-space:nowrap}
-#tvModal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:50;padding:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;color:#4a3f55;
+background:#fff5f8;background-image:radial-gradient(#ffd6e7 2.2px,transparent 2.3px),radial-gradient(#d6ecff 2.2px,transparent 2.3px),linear-gradient(180deg,#fff0f6 0%,#f3f0ff 55%,#eef9ff 100%);
+background-size:44px 44px,44px 44px,100% 100%;background-position:0 0,22px 22px,0 0;background-attachment:fixed}
+.wrap{max-width:720px;margin:0 auto;padding:18px 14px 44px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#ff8fab,#ffa8c5 40%,#c3a6ff);border-radius:26px;padding:26px 22px 22px;box-shadow:0 10px 24px rgba(255,107,157,.35);color:#fff;text-align:center}
+.hero::before{content:"✨ 🌈 ⭐";position:absolute;top:10px;left:16px;font-size:17px;letter-spacing:6px;opacity:.95}
+.hero::after{content:"🎀 🍓 ✨";position:absolute;bottom:8px;right:16px;font-size:17px;letter-spacing:6px;opacity:.95}
+h1{font-size:29px;margin:14px 0 6px;font-weight:900;letter-spacing:1px;text-shadow:0 2px 0 rgba(214,51,108,.35)}
+.tagline{font-size:15.5px;font-weight:700;background:rgba(255,255,255,.28);display:inline-block;padding:5px 16px;border-radius:99px;margin-bottom:10px}
+.intro{background:#fff;border:2.5px dashed #ffb3cd;border-radius:22px;padding:16px 18px;margin-top:16px;box-shadow:0 6px 16px rgba(255,143,171,.18);line-height:1.75;font-size:15.5px}
+.intro a{color:#fff;background:linear-gradient(120deg,#ff6b9d,#ff8fab);font-weight:800;text-decoration:none;padding:2px 12px;border-radius:99px;white-space:nowrap;box-shadow:0 3px 8px rgba(255,107,157,.4)}
+.legend{font-size:14px;color:#8a6d8f;margin-top:10px;font-weight:600}
+.todaybar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:linear-gradient(120deg,#fff0f6,#f3f0ff);border:2.5px solid #ffc2d9;border-radius:20px;padding:14px 18px;margin-top:14px;font-size:16px;font-weight:800;color:#c2255c;box-shadow:0 6px 16px rgba(255,143,171,.2)}
+.todaybar b{color:#d6336c;font-size:23px}
+.syncbadge{margin-left:auto;font-size:13px;font-weight:800;color:#9775fa;background:#fff;padding:4px 12px;border-radius:99px;border:2px solid #d0bfff}
+.syncbadge.ok{color:#1d7a3a;border-color:#8ce99a}.syncbadge.err{color:#c0392b;border-color:#ffa8a8}
+section{margin-top:30px}
+h2{font-size:22px;margin:0;font-weight:900;color:#fff;padding:11px 20px;border-radius:99px;display:inline-block;box-shadow:0 6px 14px rgba(0,0,0,.15);letter-spacing:1px}
+.sub{font-size:14px;font-weight:800;margin:10px 4px 12px}
+.s1 h2{background:linear-gradient(120deg,#ff6b9d,#ffa8c5)}.s1 .sub{color:#d6336c}
+.s2 h2{background:linear-gradient(120deg,#339af0,#74c0fc)}.s2 .sub{color:#1971c2}
+.s3 h2{background:linear-gradient(120deg,#fd7e14,#ffa94d)}.s3 .sub{color:#e8590c}
+.s4 h2{background:linear-gradient(120deg,#2fbf71,#69db7c)}.s4 .sub{color:#1d7a3a}
+.s5 h2{background:linear-gradient(120deg,#845ef7,#b197fc)}.s5 .sub{color:#6741d9}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff;border-radius:20px;padding:15px 16px;margin-bottom:11px;text-decoration:none;color:#4a3f55;box-shadow:0 4px 12px rgba(120,80,140,.1);border:2px solid #f6e8f1;border-left:8px solid #ffb3cd;transition:transform .12s}
+.row:active{transform:scale(.98)}
+.s1 .row{border-left-color:#ff8fab}.s2 .row{border-left-color:#74c0fc}.s3 .row{border-left-color:#ffa94d}.s4 .row{border-left-color:#69db7c}.s5 .row{border-left-color:#b197fc}
+.name{flex:1 1 100%;order:1;font-size:17px;font-weight:800;line-height:1.45;color:#43304f}
+.src{order:2;font-size:13.5px;font-weight:800;text-align:left;padding:4px 12px;border-radius:99px;border:2px solid}
+.s1 .src{background:#fff0f6;color:#c2255c;border-color:#ffb3cd}
+.s2 .src{background:#e7f5ff;color:#1864ab;border-color:#a5d8ff}
+.s3 .src{background:#fff4e6;color:#d9480f;border-color:#ffd8a8}
+.s4 .src{background:#ebfbee;color:#1d7a3a;border-color:#b2f2bb}
+.s5 .src{background:#f3f0ff;color:#5f3dc4;border-color:#d0bfff}
+.badge{order:3;font-size:13px;font-weight:900;padding:5px 13px;border-radius:99px;white-space:nowrap;color:#fff!important;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.badge::before{content:"🎬 "}
+.s1 .badge{background:linear-gradient(120deg,#ff6b9d,#ff8fab)!important}
+.s2 .badge{background:linear-gradient(120deg,#339af0,#74c0fc)!important}
+.s3 .badge{background:linear-gradient(120deg,#fd7e14,#ffa94d)!important}
+.s4 .badge{background:linear-gradient(120deg,#2fbf71,#69db7c)!important}
+.s5 .badge{background:linear-gradient(120deg,#845ef7,#b197fc)!important}
+.watched{order:4;font-size:13.5px;font-weight:900;color:#fff;background:linear-gradient(120deg,#20c997,#51cf66);padding:5px 13px;border-radius:99px;white-space:nowrap;box-shadow:0 3px 8px rgba(32,201,151,.4)}
+.watched::before{content:"✅ "}
+.go{order:5;margin-left:auto;font-size:15px;font-weight:900;color:#fff;background:linear-gradient(120deg,#ff6b9d,#c3a6ff);padding:9px 20px;border-radius:99px;white-space:nowrap;box-shadow:0 4px 10px rgba(255,107,157,.45)}
+.row.island{background:linear-gradient(120deg,#e7f5ff,#e6fcf5)!important;border:2.5px solid #99e9f2;border-left:8px solid #3bc9db;margin-top:16px}
+.row.island .name{flex:1 1 auto;font-size:17.5px;color:#0b7285}
+footer{text-align:center;color:#a18bb0;font-size:13px;font-weight:600;margin-top:34px;line-height:1.9}
+#tvModal{position:fixed;inset:0;background:rgba(74,47,86,.6);display:none;z-index:50;padding:14px}
 #tvModal.open{display:flex;align-items:flex-start;justify-content:center;overflow-y:auto}
-.tvbox{background:#fff;border-radius:18px;max-width:720px;width:100%;padding:18px;margin:auto 0}
-.tvbox h3{margin:2px 0 4px;font-size:19px;line-height:1.4}
-.tvmeta{color:#999;font-size:13px;margin-bottom:12px}
-.tvmedia{position:relative;width:100%;aspect-ratio:16/9;background:#111;border-radius:12px;overflow:hidden}
+.tvbox{background:#fff;border:3px solid #ffc2d9;border-radius:26px;max-width:720px;width:100%;padding:20px;margin:auto 0;box-shadow:0 16px 40px rgba(214,51,108,.3)}
+.tvbox h3{margin:2px 0 6px;font-size:20px;font-weight:900;color:#43304f;line-height:1.45}
+.tvmeta{color:#c2255c;font-size:14.5px;font-weight:800;margin-bottom:12px}
+.tvmedia{position:relative;width:100%;aspect-ratio:16/9;background:#2b1d33;border-radius:18px;overflow:hidden}
 .tvmedia iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.tvfallback{position:absolute;inset:0;background:#fdf6ec;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px}
-.tvtimer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
-.tvtimer .clock{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
-.tvhint{color:#888;font-size:13px;flex:1;min-width:140px}
-.tvbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.tvbtn{border:0;border-radius:12px;padding:13px 18px;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
-.tvbtn.primary{background:#e07b39;color:#fff}
+.tvfallback{position:absolute;inset:0;background:linear-gradient(160deg,#fff0f6,#f3f0ff);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:20px;font-size:15.5px;font-weight:700;line-height:1.7}
+.tvtimer{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:16px;background:#fff5f8;border:2px dashed #ffb3cd;border-radius:18px;padding:12px 16px}
+.tvtimer .clock{font-size:34px;font-weight:900;color:#d6336c;font-variant-numeric:tabular-nums}
+.tvhint{color:#8a6d8f;font-size:14.5px;font-weight:700;flex:1;min-width:140px;line-height:1.6}
+.tvbtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.tvbtn{border:0;border-radius:99px;padding:14px 24px;font-size:16.5px;font-weight:900;cursor:pointer;text-decoration:none;display:inline-block}
+.tvbtn.primary{background:linear-gradient(120deg,#ff6b9d,#c3a6ff);color:#fff;box-shadow:0 6px 16px rgba(255,107,157,.45)}
 .tvbtn.ghost{background:#f3ece2;color:#555}
-.tvclose{float:right;border:0;background:#f3ece2;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
+.tvclose{float:right;border:0;background:#ffe3ee;color:#d6336c;width:42px;height:42px;border-radius:50%;font-size:19px;font-weight:900;cursor:pointer}
 </style></head><body><div class="wrap">
-<h1>🎬 Annie 的教學影片入口</h1>
+<div class="hero"><h1>🌈 Annie的每日學習天地</h1><div class="tagline">🌸 先看影片，再去練習，妳可以的！💪</div></div>
 <div class="intro">用法：先看這一課的教學影片，看懂了再去
 <a href="https://gordan928.github.io/practice/practice-index.html">練習網站做題</a>；
 做錯或卡住的觀念，回到這裡重看對應那一課。
 <div class="legend">每一課都是專屬教學影片，點下去開啟學習視窗播放並自動計時，觀看時間會上傳到學習紀錄。</div></div>
-<a class="row" href="https://jh-islands.web.app/jh-islands/" target="_blank" rel="noopener" style="margin-top:14px;background:#eef4ff"><span class="name">🏝️ 國中學習島嶼星球｜知行星系</span><span class="go">▶ 開啟</span></a>
+<a class="row island" href="https://jh-islands.web.app/jh-islands/" target="_blank" rel="noopener"><span class="name">🏝️ 國中學習島嶼星球｜知行星系</span><span class="go">▶ 開啟</span></a>
+<a class="row island" href="https://spell0227.github.io/social-comics/" target="_blank" rel="noopener"><span class="name">📚 國中漫畫學習站｜地理・歷史・公民</span><span class="go">▶ 開啟</span></a>
 <div class="todaybar">⏱️ 今日觀看時間 <b id="tvTodayTotal">0 分鐘</b><span class="syncbadge" id="tvSyncBadge">尚未同步</span></div>
-<section><h2>📖 國文</h2><p class="sub">翰林版國一上・逐課精讀</p><a class="row" href="https://www.youtube.com/watch?v=V1rp1SZb4PA" target="_blank" rel="noopener" data-tv-id="tv_chinese_24908945" data-subject="國文" data-name="第一課〈夏夜〉楊喚" data-src="好題聯播網"><span class="name">第一課〈夏夜〉楊喚</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section class="s1"><h2>📖 國文</h2><p class="sub">翰林版國一上・逐課精讀</p><a class="row" href="https://www.youtube.com/watch?v=V1rp1SZb4PA" target="_blank" rel="noopener" data-tv-id="tv_chinese_24908945" data-subject="國文" data-name="第一課〈夏夜〉楊喚" data-src="好題聯播網"><span class="name">第一課〈夏夜〉楊喚</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=2d3kkqMIKgE" target="_blank" rel="noopener" data-tv-id="tv_chinese_fc9a2b69" data-subject="國文" data-name="第二課〈無心的錯誤〉劉墉" data-src="望子學院"><span class="name">第二課〈無心的錯誤〉劉墉</span><span class="watched" hidden></span><span class="src">望子學院</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=AUe7WhkgkF8" target="_blank" rel="noopener" data-tv-id="tv_chinese_24156160" data-subject="國文" data-name="第三課〈母親的教誨〉胡適" data-src="我的思房筆記"><span class="name">第三課〈母親的教誨〉胡適</span><span class="watched" hidden></span><span class="src">我的思房筆記</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=-atk6C7cyng" target="_blank" rel="noopener" data-tv-id="tv_chinese_0db554dc" data-subject="國文" data-name="語文常識（一）標點符號使用法" data-src="Ten叔叔的國文好好聽"><span class="name">語文常識（一）標點符號使用法</span><span class="watched" hidden></span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
@@ -60,7 +89,7 @@ footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1
 <a class="row" href="https://www.youtube.com/watch?v=KANk9pdMNkg" target="_blank" rel="noopener" data-tv-id="tv_chinese_01b53101" data-subject="國文" data-name="第九課〈音樂家與職籃巨星〉王溢嘉" data-src="Ten叔叔的國文好好聽"><span class="name">第九課〈音樂家與職籃巨星〉王溢嘉</span><span class="watched" hidden></span><span class="src">Ten叔叔的國文好好聽</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=YpQiI2DDP9A" target="_blank" rel="noopener" data-tv-id="tv_chinese_f68f1ffd" data-subject="國文" data-name="第十課〈玫瑰淚〉" data-src="YouTube 國中1上國文 L10"><span class="name">第十課〈玫瑰淚〉</span><span class="watched" hidden></span><span class="src">YouTube 國中1上國文 L10</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🧮 數學</h2><p class="sub">南一版國一上・鄧強老師逐小節影片</p><a class="row" href="https://www.youtube.com/watch?v=cpqjUlP9YPo" target="_blank" rel="noopener" data-tv-id="tv_math_fc3abdfd" data-subject="數學" data-name="1-1 數與數線" data-src="鄧強老師"><span class="name">1-1 數與數線</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section class="s2"><h2>🧮 數學</h2><p class="sub">南一版國一上・鄧強老師逐小節影片</p><a class="row" href="https://www.youtube.com/watch?v=cpqjUlP9YPo" target="_blank" rel="noopener" data-tv-id="tv_math_fc3abdfd" data-subject="數學" data-name="1-1 數與數線" data-src="鄧強老師"><span class="name">1-1 數與數線</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=4BhVJ0uKW58" target="_blank" rel="noopener" data-tv-id="tv_math_dde66f52" data-subject="數學" data-name="1-2 整數的加減運算" data-src="鄧強老師"><span class="name">1-2 整數的加減運算</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=dgcP3P6pdRQ" target="_blank" rel="noopener" data-tv-id="tv_math_39726881" data-subject="數學" data-name="1-3 整數的乘除運算" data-src="鄧強老師"><span class="name">1-3 整數的乘除運算</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=UdROW9PkWnY" target="_blank" rel="noopener" data-tv-id="tv_math_24684159" data-subject="數學" data-name="1-4 指數與科學記號" data-src="鄧強老師"><span class="name">1-4 指數與科學記號</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
@@ -72,7 +101,7 @@ footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1
 <a class="row" href="https://www.youtube.com/watch?v=tG4El1Fkvkg" target="_blank" rel="noopener" data-tv-id="tv_math_5cb1551e" data-subject="數學" data-name="3-2 一元一次方程式的列式與求解" data-src="鄧強老師"><span class="name">3-2 一元一次方程式的列式與求解</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=TveYGsIJVqw" target="_blank" rel="noopener" data-tv-id="tv_math_7a7028c2" data-subject="數學" data-name="3-3 一元一次方程式的應用" data-src="鄧強老師"><span class="name">3-3 一元一次方程式的應用</span><span class="watched" hidden></span><span class="src">鄧強老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🌏 社會</h2><p class="sub">翰林版國一上・地理／歷史／公民</p><a class="row" href="https://www.youtube.com/watch?v=t3fSKnjDcTY" target="_blank" rel="noopener" data-tv-id="tv_social_6e852904" data-subject="社會" data-name="地理 1 認識位置與地圖" data-src="港港社會（段考重點整理）"><span class="name">地理 1 認識位置與地圖</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section class="s3"><h2>🌏 社會</h2><p class="sub">翰林版國一上・地理／歷史／公民</p><a class="row" href="https://www.youtube.com/watch?v=t3fSKnjDcTY" target="_blank" rel="noopener" data-tv-id="tv_social_6e852904" data-subject="社會" data-name="地理 1 認識位置與地圖" data-src="港港社會（段考重點整理）"><span class="name">地理 1 認識位置與地圖</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=t3fSKnjDcTY" target="_blank" rel="noopener" data-tv-id="tv_social_985ea2f1" data-subject="社會" data-name="地理 2 世界中的臺灣" data-src="港港社會（段考重點整理）"><span class="name">地理 2 世界中的臺灣</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=41GvmnN2DjU" target="_blank" rel="noopener" data-tv-id="tv_social_85b695fc" data-subject="社會" data-name="地理 3 地形" data-src="港港社會（段考重點整理）"><span class="name">地理 3 地形</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=41GvmnN2DjU" target="_blank" rel="noopener" data-tv-id="tv_social_2458a936" data-subject="社會" data-name="地理 4 海岸與島嶼" data-src="港港社會（段考重點整理）"><span class="name">地理 4 海岸與島嶼</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
@@ -91,7 +120,7 @@ footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1
 <a class="row" href="https://www.youtube.com/watch?v=GRa-VGhZPTc" target="_blank" rel="noopener" data-tv-id="tv_social_4606687c" data-subject="社會" data-name="公民 5 原住民族部落與公民參與" data-src="港港社會（段考重點整理）"><span class="name">公民 5 原住民族部落與公民參與</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=2uWWTmrMtUI" target="_blank" rel="noopener" data-tv-id="tv_social_e5469dd5" data-subject="社會" data-name="公民 6 普世人權與人性尊嚴" data-src="港港社會（段考重點整理）"><span class="name">公民 6 普世人權與人性尊嚴</span><span class="watched" hidden></span><span class="src">港港社會（段考重點整理）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🔬 自然</h2><p class="sub">南一版國一上・逐小節</p><a class="row" href="https://www.youtube.com/watch?v=4T45uH7PHGk" target="_blank" rel="noopener" data-tv-id="tv_science_ed9e159a" data-subject="自然" data-name="1-1 探究自然的方法" data-src="曾鋒老師"><span class="name">1-1 探究自然的方法</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section class="s4"><h2>🔬 自然</h2><p class="sub">南一版國一上・逐小節</p><a class="row" href="https://www.youtube.com/watch?v=4T45uH7PHGk" target="_blank" rel="noopener" data-tv-id="tv_science_ed9e159a" data-subject="自然" data-name="1-1 探究自然的方法" data-src="曾鋒老師"><span class="name">1-1 探究自然的方法</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=I98ByAIuNPk" target="_blank" rel="noopener" data-tv-id="tv_science_ba5bb709" data-subject="自然" data-name="1-2 生命現象與細胞的發現" data-src="曾鋒老師"><span class="name">1-2 生命現象與細胞的發現</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=w4KGFu4rvHw" target="_blank" rel="noopener" data-tv-id="tv_science_e910936a" data-subject="自然" data-name="1-3 細胞的型態與構造" data-src="曾鋒老師"><span class="name">1-3 細胞的型態與構造</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=F4EwkzPNL0A" target="_blank" rel="noopener" data-tv-id="tv_science_ac5a4456" data-subject="自然" data-name="1-4 細胞的組成與物質進出方式" data-src="曾鋒老師"><span class="name">1-4 細胞的組成與物質進出方式</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
@@ -111,7 +140,7 @@ footer{text-align:center;color:#aaa;font-size:12px;margin-top:30px;line-height:1
 <a class="row" href="https://www.youtube.com/watch?v=oXZyTKRT_w8" target="_blank" rel="noopener" data-tv-id="tv_science_e2d18c0a" data-subject="自然" data-name="5-3 排泄與水分的恆定" data-src="曾鋒老師"><span class="name">5-3 排泄與水分的恆定</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=l5fhj8ErZ_Q" target="_blank" rel="noopener" data-tv-id="tv_science_1b9e2a1e" data-subject="自然" data-name="5-4 體溫的恆定" data-src="曾鋒老師"><span class="name">5-4 體溫的恆定</span><span class="watched" hidden></span><span class="src">曾鋒老師</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 </section>
-<section><h2>🔤 英文</h2><p class="sub">翰林版國一上・逐單元</p><a class="row" href="https://www.youtube.com/watch?v=PGCYNewMqGk" target="_blank" rel="noopener" data-tv-id="tv_english_e92fd0a6" data-subject="英文" data-name="Starter Unit 打招呼與自我介紹" data-src="好想講英文"><span class="name">Starter Unit 打招呼與自我介紹</span><span class="watched" hidden></span><span class="src">好想講英文</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
+<section class="s5"><h2>🔤 英文</h2><p class="sub">翰林版國一上・逐單元</p><a class="row" href="https://www.youtube.com/watch?v=PGCYNewMqGk" target="_blank" rel="noopener" data-tv-id="tv_english_e92fd0a6" data-subject="英文" data-name="Starter Unit 打招呼與自我介紹" data-src="好想講英文"><span class="name">Starter Unit 打招呼與自我介紹</span><span class="watched" hidden></span><span class="src">好想講英文</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=LF1tTdSN_E0" target="_blank" rel="noopener" data-tv-id="tv_english_92014ee9" data-subject="英文" data-name="Unit 1 Who&#x27;s That Handsome Boy?" data-src="Charlene老師文法教室"><span class="name">Unit 1 Who&#x27;s That Handsome Boy?</span><span class="watched" hidden></span><span class="src">Charlene老師文法教室</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=DYD4ggvl0qM" target="_blank" rel="noopener" data-tv-id="tv_english_09c57c33" data-subject="英文" data-name="Unit 2 What Are Those?" data-src="Charlene老師文法教室（翰林第2課）"><span class="name">Unit 2 What Are Those?</span><span class="watched" hidden></span><span class="src">Charlene老師文法教室（翰林第2課）</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
 <a class="row" href="https://www.youtube.com/watch?v=nRah9ULRqmY" target="_blank" rel="noopener" data-tv-id="tv_english_41b35730" data-subject="英文" data-name="Unit 3 Open the Magic Door" data-src="好題聯播網"><span class="name">Unit 3 Open the Magic Door</span><span class="watched" hidden></span><span class="src">好題聯播網</span><span class="badge" style="background:#e8f6ec;color:#1d7a3a">影片</span><span class="go">▶ 開啟</span></a>
